@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nexa men’s clothing</title>
+<meta name="description" content="Nexa men’s clothing: shirts, trousers, outerwear and knitwear.">
+<meta name="claude:search" content="A one-page website for Nexa, a men’s clothing shop. Visitors browse shirts, trousers, outerwear and knitwear and find the shop’s visit details. Editorial layout with large serif type, built for phones.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* Hallmark · genre: editorial · theme: custom (ink and tobacco) · deal: manual */
+/* critique: type-led, one colour block per section, photo slots left for real stock */
+:root{color-scheme:light;--paper:#f2efe8;--ink:#171a18;--mute:#555a55;--line:#c9c4b8;--accent:#8a3f1c;--on-accent:#fff8f0;--olive:#4b5138;--navy:#22304a;--sand:#b9a27c;--coal:#2c2d2e;--on-dark:#f5f1e8;
+--head:"Bricolage Grotesque",Arial,sans-serif;--body:"Figtree",system-ui,sans-serif}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--paper:#141614;--ink:#eeeae0;--mute:#b1b4ac;--line:#3a3d38;--accent:#e08a5c;--on-accent:#1b0e06}}
+:root[data-theme="dark"]{color-scheme:dark;--paper:#141614;--ink:#eeeae0;--mute:#b1b4ac;--line:#3a3d38;--accent:#e08a5c;--on-accent:#1b0e06}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit;margin:0}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--paper);color:var(--ink);font:400 1.0625rem/1.55 var(--body)}
+.wrap{width:min(100% - 2.5rem,72rem);margin-inline:auto}
+h1,h2{text-wrap:balance}
+h1,h2,h3{font-family:var(--head);line-height:1;overflow-wrap:break-word;min-width:0}
+h1{font-size:clamp(3rem,12vw,7.5rem);font-weight:800;letter-spacing:-.03em}
+h2{font-size:clamp(2rem,7vw,3.5rem);font-weight:800}
+h3{font-size:1.6rem;font-weight:500}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.25rem 1rem;padding-block:.75rem}
+.mark{font:800 1.6rem var(--head);text-decoration:none}
+nav div{display:flex;gap:1.25rem}
+nav div a,footer a{display:inline-block;padding:.65rem 0}
+.hero{padding-block:2rem 3rem;display:grid;gap:1.5rem}
+.hero p{font-size:1.25rem;color:var(--mute)}
+.btn{display:inline-block;justify-self:start;background:var(--accent);color:var(--on-accent);font-weight:600;text-decoration:none;padding:.9rem 1.6rem;border-radius:.25rem;transition:opacity .15s}
+.btn:hover{opacity:.88}.btn:active{transform:translateY(1px)}
+.rail{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));height:clamp(9rem,28vw,18rem)}
+.rail i:nth-child(1){background:var(--olive)}.rail i:nth-child(2){background:var(--sand)}.rail i:nth-child(3){background:var(--navy)}.rail i:nth-child(4){background:var(--coal)}
+section{padding-block:3.5rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1.25rem;margin-top:1.75rem}
+.slot{aspect-ratio:4/5;border-radius:.25rem;display:flex;align-items:flex-end;padding:1rem;color:var(--on-dark);background:var(--c)}
+.grid p{color:var(--mute)}.grid h3{margin:.75rem 0 .25rem}
+.fit{border-block:1px solid var(--line)}
+dl{margin-top:1.5rem}
+dl div{display:grid;grid-template-columns:minmax(6rem,1fr) 2fr;gap:1rem;padding-block:1rem;border-top:1px solid var(--line)}
+dt{font-weight:600}dd{color:var(--mute)}
+footer{background:var(--coal);color:var(--on-dark);padding-block:2.5rem}
+footer strong{display:block;font:800 clamp(4rem,24vw,12rem)/1 var(--head)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+<nav class="wrap" aria-label="Main"><a class="mark" href="#top">Nexa</a><div><a href="#collection">Collection</a><a href="#fit">Fit</a><a href="#visit">Visit</a></div></nav>
+<main id="top">
+<header class="wrap hero"><h1>Dress well, every day.</h1><p>Men’s clothing from Nexa, made easy to choose.</p><a class="btn" href="#collection">See the collection</a></header>
+<div class="rail" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<section class="wrap" id="collection"><h2>The collection</h2>
+<div class="grid">
+<article><div class="slot" style="--c:var(--olive)">Shirt photo</div><h3>Shirts</h3><p>Oxford, linen and everyday cotton.</p></article>
+<article><div class="slot" style="--c:var(--navy)">Trouser photo</div><h3>Trousers</h3><p>Chinos, denim and tailored pairs.</p></article>
+<article><div class="slot" style="--c:var(--coal)">Jacket photo</div><h3>Outerwear</h3><p>Jackets and overshirts for layering.</p></article>
+<article><div class="slot" style="--c:var(--accent);color:var(--on-accent)">Knitwear photo</div><h3>Knitwear</h3><p>Sweaters and polos for cooler days.</p></article>
+</div></section>
+<section class="fit" id="fit"><div class="wrap"><h2>Find your fit</h2>
+<dl><div><dt>Slim</dt><dd>Close through the chest and leg.</dd></div><div><dt>Regular</dt><dd>Room to move, still neat.</dd></div><div><dt>Relaxed</dt><dd>Loose and easy.</dd></div></dl></div></section>
+<section class="wrap" id="visit"><h2>Visit the shop</h2>
+<dl><div><dt>Address</dt><dd>Add your shop address</dd></div><div><dt>Hours</dt><dd>Add opening hours</dd></div><div><dt>Phone</dt><dd>Add phone or WhatsApp number</dd></div></dl></section>
+</main>
+<footer><div class="wrap"><strong>Nexa</strong><a href="#top">Back to top</a></div></footer>
+</body>
+</html>
