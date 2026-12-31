@@ -69,5 +69,20 @@ details p{padding-top:.75rem}
 <section class="wrap" id="about"><h2>About this project</h2><p style="margin-top:1.25rem">This is a non-commercial portfolio project made to practise website design. Nexa is a concept: there is no shop, no ordering and no payment. Products and prices are samples only.</p></section>
 </main>
 <footer><div class="wrap"><strong>Nexa</strong><p>Built by talhavibes999-debug · Non-commercial portfolio project</p><a href="https://github.com/talhavibes999-debug/My-first-website-">View source on GitHub</a><br><a href="#top">Back to top</a></div></footer>
+<script>
+fetch('content.json?t='+Date.now()).then(r=>r.json()).then(d=>{
+const set=(e,v)=>{if(e&&v)e.textContent=v};
+set(document.querySelector('h1'),d.headline);
+set(document.querySelector('h1').nextElementSibling,d.intro);
+set(document.querySelector('#about p'),d.about);
+document.querySelectorAll('img.slot').forEach((img,i)=>{
+const p=(d.products||[])[i];if(!p)return;
+let c=img.parentElement;while(!c.querySelector('h3'))c=c.parentElement;
+const h=c.querySelector('h3');
+set(h,p.name);set(h.nextElementSibling,p.description);set(c.querySelector('strong'),p.price);
+if(p.photo){img.src=p.photo;img.alt=p.name||''}
+});
+}).catch(()=>{});
+</script>
 </body>
 </html>

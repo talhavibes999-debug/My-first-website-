@@ -1,0 +1,31 @@
+{
+  "headline": "Dress well, every day.",
+  "intro": "A portfolio design with sample products. Nothing here is for sale.",
+  "about": "This is a non-commercial portfolio project made to practise website design. Nexa is a concept: there is no shop, no ordering and no payment. Products and prices are samples only.",
+  "products": [
+    {
+      "name": "Shirts",
+      "description": "Oxford, linen and everyday cotton.",
+      "price": "Demo price: Rs 2,499",
+      "photo": ""
+    },
+    {
+      "name": "Trousers",
+      "description": "Chinos, denim and tailored pairs.",
+      "price": "Demo price: Rs 2,999",
+      "photo": ""
+    },
+    {
+      "name": "Jackets",
+      "description": "Jackets and overshirts for layering.",
+      "price": "Demo price: Rs 4,499",
+      "photo": ""
+    },
+    {
+      "name": "T-shirts",
+      "description": "Clean basics for every day.",
+      "price": "Demo price: Rs 1,499",
+      "photo": ""
+    }
+  ]
+}
